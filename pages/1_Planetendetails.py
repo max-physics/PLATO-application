@@ -128,16 +128,16 @@ try:
                 getattr(planet, "orbital_period_uncertainty_plus_days", None),
                 getattr(planet, "orbital_period_uncertainty_minus_days", None),
             ),
+            "Semimajor axis (AU)": display_value(getattr(planet, "semimajor_axis_au", None)),
             "Semimajor axis uncertainty + / − (AU)": display_uncertainty(
                 getattr(planet, "semimajor_axis_uncertainty_plus_au", None),
                 getattr(planet, "semimajor_axis_uncertainty_minus_au", None),
             ),
-            "Semimajor axis (AU)": display_value(getattr(planet, "semimajor_axis_au", None)),
+            "Eccentricity": display_value(getattr(planet, "eccentricity", None)),
             "Eccentricity uncertainty + / −": display_uncertainty(
                 getattr(planet, "eccentricity_uncertainty_plus", None),
                 getattr(planet, "eccentricity_uncertainty_minus", None),
             ),
-            "Eccentricity": display_value(getattr(planet, "eccentricity", None)),
             "Radius (Earth radii)": display_value(planet.radius_earth),
             "Radius uncertainty + / − (Earth radii)": display_uncertainty(
                 getattr(planet, "radius_uncertainty_plus_earth", None),

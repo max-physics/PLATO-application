@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{german}
+\setmainfont{Latin Modern Roman}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage[
+  fencedCode,
+  pipeTables,
+  tableCaptions,
+  texMathDollars,
+  texMathSingleBackslash,
+  texMathDoubleBackslash,
+  smartEllipses
+]{markdown}
+\usepackage{parskip}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{PLATO Application Demo}
+\fancyhead[R]{Gesprächsvorbereitung}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+
+\title{PLATO Application Demo\\[0.4em]\large Projektüberblick für das Vorstellungsgespräch}
+\author{}
+\date{\today}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\bigskip
+\markdownInput{docs/Projektueberblick_fuer_Vorstellungsgespraech.md}
+\end{document}
